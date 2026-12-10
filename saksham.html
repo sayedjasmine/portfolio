@@ -3883,6 +3883,17 @@ html body .cs-content .container-wide:has(.persona-grid){
   }
 }
 </style>
+<style id="revamp-2026-12">
+/* ===== REVAMP 2026-12: case-study hero as a contained panel ===== */
+html body section.hero#overview.hero{ max-width:1160px !important; margin:104px auto 0 !important; border-radius:28px !important; overflow:hidden !important;
+  min-height:0 !important; height:auto !important; padding:52px 56px 50px !important; box-sizing:border-box !important; isolation:isolate;
+  box-shadow:inset 0 0 0 1px rgba(24,24,27,.06) !important; }
+html body section.hero#overview > .hero-sparks{ display:none !important; }
+html body section.hero#overview > .hero-aurora{ opacity:.85; }
+@media (max-width:1200px){ html body section.hero#overview.hero{ margin-left:24px !important; margin-right:24px !important; } }
+@media (max-width:820px){ html body section.hero#overview.hero{ margin:88px 16px 0 !important; border-radius:22px !important; padding:30px 22px 28px !important; } }
+@media (prefers-reduced-motion: reduce){ html body section.hero#overview .hero-aurora i{ animation:none !important; } }
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -3927,7 +3938,7 @@ html body .cs-content .container-wide:has(.persona-grid){
     <div class="hero-content">
       <p class="hero-tag">Accessibility · EdTech · Inclusive Design</p>
       <h1>Saksham</h1>
-      <p class="hero-sub">An accessibility-first learning library for neurodivergent students in India, taken from research through high-fidelity design and then coded into a live web version I'm still expanding. The research was published in the TAGA 2026 Journal. The reframe that shaped it: I set out to build a learning app and realized I was designing a way for children to feel capable.</p>
+      <p class="hero-sub">A learning library for neurodivergent students in India. I did the research and design, then coded it into a live site I&rsquo;m still adding to. The research was published in the TAGA 2026 Journal.</p>
       <div class="hero-meta">
         <div>
           <div class="hero-meta-label">My Role</div>
@@ -4007,7 +4018,7 @@ html body .cs-content .container-wide:has(.persona-grid){
       <div class="ag-eyebrow">At a glance</div>
       <div class="ag-grid">
         <div class="ag-col"><span class="ag-num">01</span><div class="ag-k">The challenge</div><div class="ag-v">Neurodivergent students in India had almost no learning tools designed for how they actually read, focus, and process information.</div></div>
-        <div class="ag-col"><span class="ag-num">02</span><div class="ag-k">What I did</div><div class="ag-v">As sole designer, researcher, and developer, I owned it end to end, from field research in India through the high-fidelity design to the front-end code that shipped the live library.</div></div>
+        <div class="ag-col"><span class="ag-num">02</span><div class="ag-k">What I did</div><div class="ag-v">As sole designer, researcher, and developer, I handled everything, from field research in India through the high-fidelity design to the front-end code that shipped the live library.</div></div>
         <div class="ag-col ag-out"><span class="ag-num">03</span><div class="ag-k">The outcome</div><div class="ag-v"><strong>A live, accessible reading library in six languages</strong>, with the research published in the Technical Association of the Graphic Arts (TAGA) 2026 Journal.</div></div>
       </div>
     </div>
@@ -4017,10 +4028,10 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="overview-detail">
     <div class="container fade-in">
       <p class="section-eyebrow">Introduction</p>
-      <h2 class="section-title">Designing for neurodiversity in<br /><em>Indian education.</em></h2>
-      <p class="cs-take">40 students, no tools, one teaching style: the gap Saksham was built to close.</p>
+      <h2 class="section-title">Designing for neurodivergent students in India</h2>
+      <p class="cs-take">40 students, no tools, and one teaching style for all of them.</p>
       <p class="body-text">An educator in India told me something I couldn't stop thinking about: <strong>&ldquo;I have 40 students and no tools. I know some of them learn differently, but all I can do is teach the same way and hope for the best.&rdquo;</strong> That became the foundation for everything I designed.</p>
-      <p class="body-text role-callout" style="margin-top: 16px; padding: 16px 20px; background: var(--rose-bg); border-radius: 10px; font-size: 13.5px;"><strong>My role:</strong> Sole designer, researcher, and developer, end to end: research, interaction design, high-fidelity prototyping, usability testing, the front-end code of the live version, and the published Technical Association of the Graphic Arts (TAGA) 2026 paper.</p>
+      <p class="body-text role-callout" style="margin-top: 16px; padding: 16px 20px; background: var(--rose-bg); border-radius: 10px; font-size: 13.5px;"><strong>My role:</strong> Sole designer, researcher, and developer: research, interaction design, high-fidelity prototyping, usability testing, the front-end code of the live version, and the published Technical Association of the Graphic Arts (TAGA) 2026 paper.</p>
       <p class="body-text">In India, where roughly 8% of schoolchildren have a specific learning disorder (pooled prevalence, Indian Journal of Psychological Medicine, 2023), children with dyslexia, ADHD, and autism face a system that wasn't built for them. Tools don't adapt to their cognition, interfaces overwhelm instead of support, and stigma means many go undiagnosed entirely.</p>
     </div>
   </section>
@@ -4031,8 +4042,8 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="problem">
     <div class="container fade-in">
       <p class="section-eyebrow">Problem Statement</p>
-      <h2 class="section-title">How might we create an experience that adapts to each <em>learner's</em> cognitive style?</h2>
-      <p class="body-text">I audited the tools these students actually use: Byju's, Duolingo, government e-learning apps. Not one offered cognitive adaptation. All were built for a &ldquo;default&rdquo; student: fast-paced, visually dense, text-heavy. For a child with dyslexia those interfaces don't just fail to help, <strong>they create anxiety.</strong></p>
+      <h2 class="section-title">How might we create an experience that adapts to each learner&rsquo;s cognitive style?</h2>
+      <p class="body-text">I audited the tools these students use: Byju's, Duolingo, government e-learning apps. Not one offered cognitive adaptation. All were built for a &ldquo;default&rdquo; student: fast-paced, visually dense, text-heavy. For a child with dyslexia those interfaces don't just fail to help, <strong>they create anxiety.</strong></p>
     </div>
 
     <div class="container-wide fade-in">
@@ -4057,7 +4068,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="research" style="background: var(--light-bg);">
     <div class="container fade-in">
       <p class="section-eyebrow">Research</p>
-      <h2 class="section-title">Three groups,<br />one pattern in <em>every interview.</em></h2>
+      <h2 class="section-title">One pattern across three groups</h2>
       <p class="cs-take">The children were not struggling with the content. They were struggling with the interface.</p>
       <p class="body-text">Educators, parents and accessibility experts have different vantage points, so I expected three different problem statements. Instead every interview described the same moment: <strong>a child who could follow the material out loud, then shut down the second it appeared on a screen.</strong></p>
     </div>
@@ -4132,7 +4143,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="design" style="background: var(--light-bg);">
     <div class="container fade-in">
       <p class="section-eyebrow">Design Process</p>
-      <h2 class="section-title">From empathy to<br /><em>interactive prototype.</em></h2>
+      <h2 class="section-title">From research to prototype</h2>
       <p class="cs-take">Five stages from interviews to a tested prototype, each refined against educator and parent feedback.</p>
     </div>
 
@@ -4215,8 +4226,8 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="decisions">
     <div class="container fade-in">
       <p class="section-eyebrow">Design Decisions</p>
-      <h2 class="section-title">Where the classroom<br /><em>overruled the studio.</em></h2>
-      <p class="cs-take">Three times the move I was sure of would have made the tool harder for the child to use.</p>
+      <h2 class="section-title">What the classroom changed</h2>
+      <p class="cs-take">Three times, the choice I was sure about would have made the tool harder for kids to use.</p>
 
       <div class="decisions-list fade-in">
 
@@ -4251,8 +4262,8 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="accessibility">
     <div class="container fade-in">
       <p class="section-eyebrow">Accessibility</p>
-      <h2 class="section-title">Every accessibility choice,<br />and <em>who it is for.</em></h2>
-      <p class="cs-take">Accessibility was the brief, not a checklist bolted on at the end.</p>
+      <h2 class="section-title">Accessibility choices and who they serve</h2>
+      <p class="cs-take">Accessibility shaped the design from the start.</p>
     </div>
     <div class="container-wide">
       <div class="method-grid fade-in">
@@ -4296,8 +4307,8 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="solution">
     <div class="container fade-in">
       <p class="section-eyebrow">Solution</p>
-      <h2 class="section-title">Introducing <em>Saksham.</em></h2>
-      <p class="cs-take">"Saksham" means "capable." Every feature traces to a research finding, nothing decorative.</p>
+      <h2 class="section-title">The final design</h2>
+      <p class="cs-take">"Saksham" means "capable." Every feature comes from a research finding.</p>
       <p class="body-text">The customizable dashboard, because children shut down when they can't control their environment; guided reading, because educators called audio reinforcement the most effective intervention they'd seen; offline access, because fewer than <strong>one in five</strong> rural schools in India has an internet connection (UDISE+, 2021&ndash;22).</p>
     </div>
 
@@ -4340,7 +4351,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="impact" class="impact-section">
     <div class="container fade-in">
       <p class="section-eyebrow">Impact</p>
-      <h2 class="section-title">From a personal project to a<br /><em>live, growing library.</em></h2>
+      <h2 class="section-title">Building the live library</h2>
       <p class="body-text">Rather than leave Saksham in Figma, I built it into a working library. To pressure-test it beyond my own assumptions I partnered with New Grace English School in India, met with their teachers about what their neurodivergent learners needed, then taught a session using the tool. <strong>Seeing it work in a real classroom rather than a usability lab</strong> is what convinced me the choices were landing.</p>
     </div>
 
@@ -4401,7 +4412,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="reflection" class="reflection-section">
     <div class="container fade-in">
       <p class="section-eyebrow">Reflection & Next Steps</p>
-      <h2 class="section-title">What I got wrong,<br />what I'd <em>change.</em></h2>
+      <h2 class="section-title">What I got wrong, and what I&rsquo;d change</h2>
       <p class="body-text">My biggest blind spot was the design phase. I leaned on parents and educators as proxies instead of getting direct input from the children themselves while the decisions were still open. The classroom session came at the end as a pressure test, not the participatory research it should have been. There is a real gap between what adults report and what children experience, and closing it is the essential next step.</p>
 
 
@@ -4446,7 +4457,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <div class="cs-endcard fade-in">
     <div class="cs-endcard-copy">
       <p class="cs-endcard-eyebrow">Thanks for reading</p>
-      <h2 class="cs-endcard-title">Let&rsquo;s talk.</h2>
+      <h2 class="cs-endcard-title">Get in touch</h2>
       <p class="cs-endcard-sub">My one-page resume, or reach me directly.</p>
     </div>
     <div class="cs-endcard-links">

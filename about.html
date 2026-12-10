@@ -1513,7 +1513,7 @@ footer.site-footer .foot-links a i{ font-style:normal; opacity:.45; font-size:11
 }
 @media (max-width:640px){
   .ab-profile{ padding:48px 20px 0; }
-  .pf-photo{ max-width:100%; }
+  .pf-photo{ max-width:200px; }
   .ab-grid-wrap{ padding:48px 20px 0; }
   .ab-grid{ gap:10px; }
   .ab-grid figcaption{ opacity:1; transform:none; font-size:11.5px; padding:30px 12px 12px; }
@@ -2409,6 +2409,11 @@ html body .cs-content .container-wide:has(.persona-grid){
   }
 }
 </style>
+<style id="revamp-2026-12">
+/* portrait: less sky above the head; smaller on phones */
+html body .ab-profile .pf-photo img{ object-position:center 40% !important; }
+@media (max-width:640px){ html body .ab-profile .pf-photo{ max-width:120px !important; border-radius:18px; } }
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -2523,14 +2528,14 @@ html body .cs-content .container-wide:has(.persona-grid){
     <div class="pf-photo"><img width="700" height="1050" src="assets/jasmine-headshot.JPG" alt="Jasmine Sayed" loading="eager" fetchpriority="high" decoding="sync" /></div>
     <div class="pf-info">
       <h2 class="pf-name">Jasmine Sayed</h2>
-      <p class="pf-role">Product Designer &middot; Seattle &amp; San Francisco</p>
+      <p class="pf-role">Product Designer &middot; San Francisco Bay Area</p>
       <div class="pf-bio">
         <p><strong>I'm a product designer who specializes in the hard stuff:</strong> complex, technical, and AI products. My work runs from an 11,000-model AI platform, Microsoft Foundry, with the CoreAI team, to a privacy-first identity app I led the design of, and a live accessibility product I designed and coded myself. I work where research, design, and code overlap. I ship the thing.</p>
         <p>What I care about most: the tradeoffs, the features worth cutting, the moment the research contradicts the obvious answer. As President of UXFest I ran a 140+ person UX hackathon end to end, and I bring that same ownership to every product I work on: define the problem, make the call, and ship it.</p>
       </div>
     </div>
     <div class="pf-meta">
-        <div class="pf-col"><b>Based in</b><span>Seattle &amp; San Francisco</span></div>
+        <div class="pf-col"><b>Based in</b><span>San Francisco Bay Area</span></div>
         <div class="pf-col"><b>Education</b><span>M.S. Human-Centered Design &amp; Engineering</span><em>University of Washington · B.S. Graphic Communication, Cal Poly SLO</em></div>
         <div class="pf-col"><b>Looking for</b><span>Full-time roles, available now</span><em>Open to relocation &middot; M.S. completes June 2027 and supports full-time work</em></div>
     </div>

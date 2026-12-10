@@ -3887,6 +3887,17 @@ html body .cs-content .container-wide:has(.persona-grid){
   }
 }
 </style>
+<style id="revamp-2026-12">
+/* ===== REVAMP 2026-12: case-study hero as a contained panel ===== */
+html body section.hero#overview.hero{ max-width:1160px !important; margin:104px auto 0 !important; border-radius:28px !important; overflow:hidden !important;
+  min-height:0 !important; height:auto !important; padding:52px 56px 50px !important; box-sizing:border-box !important; isolation:isolate;
+  box-shadow:inset 0 0 0 1px rgba(24,24,27,.06) !important; }
+html body section.hero#overview > .hero-sparks{ display:none !important; }
+html body section.hero#overview > .hero-aurora{ opacity:.85; }
+@media (max-width:1200px){ html body section.hero#overview.hero{ margin-left:24px !important; margin-right:24px !important; } }
+@media (max-width:820px){ html body section.hero#overview.hero{ margin:88px 16px 0 !important; border-radius:22px !important; padding:30px 22px 28px !important; } }
+@media (prefers-reduced-motion: reduce){ html body section.hero#overview .hero-aurora i{ animation:none !important; } }
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -3931,7 +3942,7 @@ html body .cs-content .container-wide:has(.persona-grid){
     <div class="hero-content">
       <p class="hero-tag">UX Design · Website Redesign · Climate Tech</p>
       <h1>Nexstera<br /><em>Tech</em></h1>
-      <p class="hero-sub">Designed the investor and education site for a lithium-ion battery AI startup, reframing a confusing pitch into a clear, investor-ready story and shipping the design system the team now builds on.</p>
+      <p class="hero-sub">I designed the investor and education site for an AI startup working on lithium-ion batteries, turned a confusing pitch into a clear story, and built the design system the team still uses.</p>
       <div class="hero-meta">
         <div>
           <div class="hero-meta-label">My Role</div>
@@ -3997,7 +4008,7 @@ html body .cs-content .container-wide:has(.persona-grid){
       <div class="ag-eyebrow">At a glance</div>
       <div class="ag-grid">
         <div class="ag-col"><span class="ag-num">01</span><div class="ag-k">The challenge</div><div class="ag-v">A climate-tech startup's site did not explain what the company did, so investors bounced before they understood the product.</div></div>
-        <div class="ag-col"><span class="ag-num">02</span><div class="ag-k">What I did</div><div class="ag-v">On the Iter8 studio team, working with Nexstera's founders, I owned the investor and education pages end to end: founder interviews, journey mapping, the shipped design system. <strong>Rebuilt the wireframe from scratch</strong> after the CEO said an early version recreated the very problem we were fixing.</div></div>
+        <div class="ag-col"><span class="ag-num">02</span><div class="ag-k">What I did</div><div class="ag-v">On the Iter8 studio team, working with Nexstera's founders, I owned the investor and education pages: founder interviews, journey mapping, the shipped design system. <strong>Rebuilt the wireframe from scratch</strong> after the CEO said an early version recreated the very problem we were fixing.</div></div>
         <div class="ag-col ag-out"><span class="ag-num">03</span><div class="ag-k">The outcome</div><div class="ag-v"><strong>A story investors could finally follow.</strong> The redesign reframed 'what does this company do?' into a clear, fundable pitch, backed by a reusable design system.</div></div>
       </div>
     </div>
@@ -4009,9 +4020,9 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="problem">
     <div class="container fade-in">
       <p class="section-eyebrow">Problem Identification</p>
-      <h2 class="section-title">A brilliant product<br />nobody could explain.</h2>
+      <h2 class="section-title">A strong product that was hard to explain</h2>
       <p class="body-text">Lithium-ion batteries hidden in waste streams cause hundreds of facility fires a year. Nexstera built Pyrotack, an AI system that detects them before they ignite. <strong>The technology worked; nobody outside the founding team understood why it mattered.</strong> The site read like a spec sheet: dense, jargon-heavy, no investor pathway.</p>
-      <p class="body-text role-callout" style="margin-top: 16px; padding: 16px 20px; background: var(--green-bg); border-radius: 10px; font-size: 13.5px;"><strong>My role:</strong> UX designer. Owned the Investor and Education pages end-to-end: competitive analysis, journey mapping, wireframing, visual design, prototyping, and usability testing.</p>
+      <p class="body-text role-callout" style="margin-top: 16px; padding: 16px 20px; background: var(--green-bg); border-radius: 10px; font-size: 13.5px;"><strong>My role:</strong> UX designer. Owned the Investor and Education pages: competitive analysis, journey mapping, wireframing, visual design, prototyping, and usability testing.</p>
       <p class="body-text">I asked one question: <strong>"If I were an investor landing here for the first time, would I understand what this company does within 30 seconds?"</strong> The answer was no. Three critical gaps stood out:</p>
     </div>
 
@@ -4042,7 +4053,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="research" style="background: var(--light-bg);">
     <div class="container fade-in">
       <p class="section-eyebrow">User Research</p>
-      <h2 class="section-title">Two audiences,<br />one <em>drop-off point.</em></h2>
+      <h2 class="section-title">Two audiences, one drop-off point</h2>
       <p class="body-text">I mapped the investor and the cold visitor in parallel, expecting them to diverge. They diverged on everything except where both gave up: <strong>the homepage, before either found what they came for.</strong> The fix was not more information, it was a sequence that earned attention before spending it.</p>
     </div>
 
@@ -4246,7 +4257,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="insights">
     <div class="container fade-in">
       <p class="section-eyebrow">Key Insights</p>
-      <h2 class="section-title">Three findings that changed<br />the direction of this project.</h2>
+      <h2 class="section-title">Three findings that changed the direction</h2>
       </div>
     <div class="container-wide">
       <div class="insights-grid fade-in">
@@ -4275,7 +4286,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="design" style="background: var(--light-bg);">
     <div class="container fade-in">
       <p class="section-eyebrow">Design Process</p>
-      <h2 class="section-title">One page carrying<br />three <em>different jobs.</em></h2>
+      <h2 class="section-title">One page doing three jobs</h2>
       <p class="body-text">The sketches and mid-fidelity frames below are where I worked that out.</p>
     </div>
 
@@ -4315,8 +4326,8 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="decisions">
     <div class="container fade-in">
       <p class="section-eyebrow">Design Decisions</p>
-      <h2 class="section-title">The trade-offs <em>behind</em><br />the redesign.</h2>
-      <p class="cs-take">Three calls that decided whether the site argued for Nexstera or only described it.</p>
+      <h2 class="section-title">Trade-offs</h2>
+      <p class="cs-take">Three decisions shaped how the site pitches Nexstera.</p>
 
       <div class="decisions-list fade-in">
 
@@ -4349,7 +4360,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="scope">
     <div class="container fade-in">
       <p class="section-eyebrow">Scope</p>
-      <h2 class="section-title">What I chose <em>not</em> to build.</h2>
+      <h2 class="section-title">What I chose not to build</h2>
       <p class="body-text">Eight weeks and a seed-stage budget meant every hour on one feature was an hour taken from the raise. I ranked every opportunity against one test: <strong>does this move an investor closer to a meeting?</strong> Three promising ideas failed it.</p>
     </div>
     <div class="container-wide fade-in">
@@ -4360,7 +4371,7 @@ html body .cs-content .container-wide:has(.persona-grid){
         </div>
         <div class="opp-card">
           <div class="opp-category">Deferred · Engagement</div>
-          <div class="opp-text">A public progress tracker and shareable infographics for curious visitors. A real growth lever, and a distraction from the one page that had to convert. Parked until the funnel it feeds actually exists.</div>
+          <div class="opp-text">A public progress tracker and shareable infographics for curious visitors. A real growth lever, and a distraction from the one page that had to convert. Parked until the funnel it feeds exists.</div>
         </div>
         <div class="opp-card">
           <div class="opp-category">Deferred · Operations</div>
@@ -4374,7 +4385,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="design-system">
     <div class="container fade-in">
       <p class="section-eyebrow">Design System &amp; Handoff</p>
-      <h2 class="section-title">A visual language the team could <em>actually build.</em></h2>
+      <h2 class="section-title">A design system the team could build with</h2>
       <p class="cs-take">Because the founders would maintain the site themselves, I designed for handoff from the first component.</p>
       <p class="body-text">I built a modular system of colors and typography grounded in Nexstera's sustainability mission: reusable blocks and tokens the team could recombine in Webflow without redrawing anything.</p>
     </div>
@@ -4435,7 +4446,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="solution">
     <div class="container fade-in">
       <p class="section-eyebrow">Solution</p>
-      <h2 class="section-title">Introducing Nexstera Tech's<br /><em>new website.</em></h2>
+      <h2 class="section-title">The new website</h2>
       <p class="cs-take">Each page now has one job, one audience, one next step.</p>
       <p class="body-text">The homepage builds emotional urgency, the investor page converts interest into meetings, and the education hub positions Nexstera as a thought leader. Every decision traces back to research.</p>
     </div>
@@ -4493,7 +4504,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="impact" class="impact-section">
     <div class="container fade-in">
       <p class="section-eyebrow">Impact</p>
-      <h2 class="section-title">From "what does this company do?" to <em>a story investors could back.</em></h2>
+      <h2 class="section-title">Results</h2>
       <p class="body-text">Investors who previously bounced explored the dedicated investor page and reached out for meetings. The company went on to close its first seed round, with the founders crediting the platform's new clarity as part of what helped them get there.</p>
     </div>
 
@@ -4520,7 +4531,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="reflection" class="reflection-section">
     <div class="container fade-in">
       <p class="section-eyebrow">Reflection</p>
-      <h2 class="section-title">What I'd do differently<br />& <em>what stays with me.</em></h2>
+      <h2 class="section-title">What I&rsquo;d do differently</h2>
       <p class="body-text">If I could restart this, I'd push for direct investor interviews early. My journey maps came from competitive analysis and think-aloud sessions with proxy users, and nothing replaces hearing an actual investor say &ldquo;this is where I'd leave the page.&rdquo; I also underestimated the design system; front-loading it paid off in the final sprint.</p>
 
       <div class="callout-box">
@@ -4539,7 +4550,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <div class="cs-endcard fade-in">
     <div class="cs-endcard-copy">
       <p class="cs-endcard-eyebrow">Thanks for reading</p>
-      <h2 class="cs-endcard-title">Let&rsquo;s talk.</h2>
+      <h2 class="cs-endcard-title">Get in touch</h2>
       <p class="cs-endcard-sub">My one-page resume, or reach me directly.</p>
     </div>
     <div class="cs-endcard-links">

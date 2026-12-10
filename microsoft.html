@@ -3636,6 +3636,17 @@ html body .cs-content .container-wide:has(.persona-grid){
   }
 }
 </style>
+<style id="revamp-2026-12">
+/* ===== REVAMP 2026-12: case-study hero as a contained panel ===== */
+html body section.hero#overview.hero{ max-width:1160px !important; margin:104px auto 0 !important; border-radius:28px !important; overflow:hidden !important;
+  min-height:0 !important; height:auto !important; padding:52px 56px 50px !important; box-sizing:border-box !important; isolation:isolate;
+  box-shadow:inset 0 0 0 1px rgba(24,24,27,.06) !important; }
+html body section.hero#overview > .hero-sparks{ display:none !important; }
+html body section.hero#overview > .hero-aurora{ opacity:.85; }
+@media (max-width:1200px){ html body section.hero#overview.hero{ margin-left:24px !important; margin-right:24px !important; } }
+@media (max-width:820px){ html body section.hero#overview.hero{ margin:88px 16px 0 !important; border-radius:22px !important; padding:30px 22px 28px !important; } }
+@media (prefers-reduced-motion: reduce){ html body section.hero#overview .hero-aurora i{ animation:none !important; } }
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -3680,7 +3691,7 @@ html body .cs-content .container-wide:has(.persona-grid){
     <div class="hero-content">
       <p class="hero-tag">UX Research · Usability Testing · AI Platform</p>
       <h1>Foundry<br /><em>Agent Builder</em></h1>
-      <p class="hero-sub">8 of 8 participants hit the same blocker, a usability catastrophe on Nielsen&rsquo;s severity scale. The moderated study on Microsoft's agent-building platform turned a deprioritized known bug into a priority fix, and sent five findings to the Foundry design team.</p>
+      <p class="hero-sub">A moderated usability study of Microsoft&rsquo;s agent-building platform, run on a team of four researchers. All 8 participants hit the same blocker, the top rating on Nielsen&rsquo;s severity scale. The study moved that deprioritized bug up to a priority fix and sent five more findings to the Foundry design team.</p>
       <div class="hero-meta">
         <div>
           <div class="hero-meta-label">My Role</div>
@@ -3828,8 +3839,8 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="questions">
     <div class="container fade-in">
       <p class="section-eyebrow">Research Questions</p>
-      <h2 class="section-title">What we set out<br />to understand.</h2>
-      <p class="cs-take">The question that framed everything: when does confusion stop being a learning curve and become a dead end?</p>
+      <h2 class="section-title">What we wanted to learn</h2>
+      <p class="cs-take">Our main question: at what point does confusion stop being a learning curve and become a dead end?</p>
     </div>
 
     <div class="container fade-in">
@@ -3860,8 +3871,8 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="method" style="background: var(--light-bg);">
     <div class="container fade-in">
       <p class="section-eyebrow">Method</p>
-      <h2 class="section-title">How we conducted<br />the study.</h2>
-      <p class="cs-take">Eight moderated Think-Aloud sessions, chosen to catch not just where users failed but why.</p>
+      <h2 class="section-title">How we ran the study</h2>
+      <p class="cs-take">We ran eight moderated think-aloud sessions to see where people got stuck and why.</p>
       <p class="body-text">I chose moderated testing because the research centered on mental models: unmoderated sessions capture task failure but not why. Think-Aloud exposed participants' reasoning in real time, and <strong>their silences were often the most revealing part.</strong></p>
     </div>
 
@@ -3930,8 +3941,8 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="findings">
     <div class="container fade-in">
       <p class="section-eyebrow">Findings</p>
-      <h2 class="section-title">What worked well.</h2>
-      <p class="cs-take">Some patterns were already landing, and naming them tells the team what to protect.</p>
+      <h2 class="section-title">What worked well</h2>
+      <p class="cs-take">Some parts already worked well, and the team should keep them.</p>
     </div>
 
     <div class="container fade-in">
@@ -3961,7 +3972,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="improvements" style="background: var(--light-bg);">
     <div class="container fade-in">
       <p class="section-eyebrow">Areas of Improvement</p>
-      <h2 class="section-title">Five issues. One that stops <em>everything.</em></h2>
+      <h2 class="section-title">Five issues, and one that blocked everyone</h2>
       <p class="cs-take">One issue rated a Nielsen severity 4, a usability catastrophe, and it stopped all eight participants.</p>
       <p class="body-text">I ranked findings on Nielsen's severity scale. A confusing label is a different problem than a blocker stopping every user from finishing the core task. <strong>Severity framing gave the team a roadmap, not a list of complaints.</strong></p>
     </div>
@@ -4103,8 +4114,8 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="impact" class="impact-section">
     <div class="container fade-in">
       <p class="section-eyebrow">Study at a Glance</p>
-      <h2 class="section-title">The numbers behind<br />the <em>research.</em></h2>
-      <p class="cs-take">A study earns its keep by changing a decision. This one did.</p>
+      <h2 class="section-title">The numbers</h2>
+      <p class="cs-take">The study changed a product decision: the blocker is now a priority fix.</p>
       
     </div>
 
@@ -4152,7 +4163,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <section id="reflection" class="reflection-section">
     <div class="container fade-in">
       <p class="section-eyebrow">Reflection</p>
-      <h2 class="section-title">What I learned & <em>what surprised me.</em></h2>
+      <h2 class="section-title">What I learned</h2>
       <p class="body-text">The biggest lesson was adaptability. The guardrail blocker hit every participant from session one, forcing a real-time call: help them past it and lose data on its impact, or let them struggle and lose everything downstream. I chose a hybrid, letting them attempt it fully while I documented the confusion, then handing over a workaround so we could still test the rest.</p>
 
       <div class="callout-box">
@@ -4207,7 +4218,7 @@ html body .cs-content .container-wide:has(.persona-grid){
   <div class="cs-endcard fade-in">
     <div class="cs-endcard-copy">
       <p class="cs-endcard-eyebrow">Thanks for reading</p>
-      <h2 class="cs-endcard-title">Let&rsquo;s talk.</h2>
+      <h2 class="cs-endcard-title">Get in touch</h2>
       <p class="cs-endcard-sub">My one-page resume, or reach me directly.</p>
     </div>
     <div class="cs-endcard-links">
